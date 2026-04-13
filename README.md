@@ -11,9 +11,9 @@
 
 ## What is ShiftSense AI?
 
-ShiftSense AI is a **3-agent LangGraph pipeline** that brings pre-alarm early warning intelligence to industrial shift operations — going beyond reactive threshold monitoring to catch equipment failures before any alarm fires.
+ShiftSense AI is a **3-agent LangGraph pipeline** that brings pre-alarm early warning intelligence to industrial shift operations, going beyond reactive threshold monitoring to catch equipment failures before any alarm fires.
 
-Built as a portfolio project for the **Tech Talent Summit (April 2026)**, this project directly mirrors and extends the architecture of **Cognite's Atlas AI** RCA module — specifically targeting the gap between their current alarm-reactive system and their future NVIDIA NV-Tesseract-powered predictive intelligence roadmap.
+Built as a portfolio project for the **Tech Talent Summit (April 2026)**, this project directly mirrors and extends the architecture of **Cognite's Atlas AI** RCA module, specifically targeting the gap between their current alarm-reactive system and their future NVIDIA NV-Tesseract-powered predictive intelligence roadmap.
 
 ---
 
@@ -40,7 +40,7 @@ Built as a portfolio project for the **Tech Talent Summit (April 2026)**, this p
 | Operations Summarizer | Shift Report Agent |
 | Industrial Knowledge Graph | Asset Knowledge dict (mini-KG) |
 
-**Key differentiator:** ShiftSense adds *pre-alarm* pattern detection — the gap Cognite is closing with their NVIDIA NV-Tesseract partnership.
+**Key differentiator:** ShiftSense adds *pre-alarm* pattern detection, the gap Cognite is closing with their NVIDIA NV-Tesseract partnership.
 
 ---
 
@@ -55,7 +55,7 @@ Built as a portfolio project for the **Tech Talent Summit (April 2026)**, this p
 | **Turbine multi-parameter alarm** | Turbine TG-3 | CRITICAL — two simultaneous alarms, shutdown required |
 
 **Best demo scenario: "Pre-alarm early warning"**
-All sensor readings look green on the chart — below every alarm limit. The agent flags it anyway because the *rate of change is accelerating*. This is what makes Cognite engineers lean in.
+All sensor readings look green on the chart, below every alarm limit. The agent flags it anyway because the *rate of change is accelerating*. This is what makes Cognite engineers lean in.
 
 ---
 
@@ -115,7 +115,7 @@ pip install langgraph streamlit pandas plotly numpy openai
 streamlit run app.py
 ```
 
-Opens at `http://localhost:8501`. No API key required — runs in mock mode by default.
+Opens at `http://localhost:8501`. No API key required, runs in mock mode by default.
 
 **To enable live GPT-4o-mini (optional):**
 In `app.py`, change line 32 from:
