@@ -133,6 +133,13 @@ api_key = "your-openai-key-here"
 
 ---
 
+| File | Description |
+|---|---|
+| `app.py` | Streamlit UI — all 4 result tabs |
+| `pipeline/pipeline.py` | LangGraph 3-agent StateGraph |
+| `data/industrial_data.py` | Asset knowledge graph + sensor scenarios |
+| `requirements.txt` | Python dependencies |
+
 ## The Cognite Connection
 
 This project was built after researching Cognite's public product roadmap and engineering documentation:
